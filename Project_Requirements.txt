@@ -1,0 +1,49 @@
+# PROJECT REQUIREMENTS
+## Operations SLA Analytics
+
+### 1. Project Overview
+This project analyzes support and operations tickets using Microsoft Power BI.
+
+### 2. Project Objective
+- Analyze total support tickets.
+- Monitor ticket resolution time.
+- Identify SLA breaches.
+- Improve operational performance.
+
+### 3. Stakeholder
+Support Team Manager and Operations Manager.
+
+### 4. Key Performance Indicators (KPIs)
+- Total Tickets
+- Total Resolution Hours
+- Total SLA Hours
+- SLA Breach Rate
+- SLA Compliance Rate
+
+### 5. Required Features
+- KPI analysis
+- Data validation
+- Interactive filters
+- Priority-wise ticket analysis
+- Category-wise ticket analysis
+- Channel-wise ticket analysis
+- SLA performance analysis
+
+### 6. Tools Used
+- Microsoft Excel
+- Microsoft Power BI
+
+### 7. Expected Output
+An interactive Power BI dashboard showing ticket performance and SLA analysis.
+
+### 8. Success Criteria
+- Accurate ticket counts.
+- Correct SLA calculations.
+- Clear dashboard visuals.
+- Easy-to-understand analysis.
+
+### 9. Limitations
+This project uses simulated practice data. Results are for learning and demonstration purposes.
+
+### 10. Conclusion
+The project helps identify SLA breaches and understand support ticket performance.

@@ -1,0 +1,27 @@
+# Operations SLA Analytics – Data Validation Report
+
+## 1. Project Details
+Project Name: Operations SLA Analytics  
+Tool Used: Microsoft Excel and Power BI  
+Dataset: Operations_SLA_Dataset.xlsx  
+Total Records: 30
+
+## 2. Validation Checks
+- Checked Ticket IDs for missing values.
+- Checked Created_Date format.
+- Checked Priority and Category values.
+- Checked SLA_Hours and Resolution_Hours.
+- Checked SLA_Status calculations.
+- Checked duplicate ticket records.
+
+## 3. SLA Validation Results
+- Total Tickets: 30
+- SLA Met: 24
+- SLA Breached: 6
+- SLA Compliance Rate: 80%
+- SLA Breach Rate: 20%
+
+## 4. Conclusion
+The dataset was reviewed for basic data quality and SLA calculations. The dashboard shows 80% SLA compliance and 20% SLA breaches.
+
+Note: This project uses simulated practice data for learning and analysis.

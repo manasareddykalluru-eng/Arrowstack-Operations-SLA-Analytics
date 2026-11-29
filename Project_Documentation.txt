@@ -1,0 +1,37 @@
+OPERATIONS SLA ANALYTICS
+PROJECT DOCUMENTATION
+
+1. Introduction
+This project analyzes support ticket data to understand operational performance and Service Level Agreement (SLA) compliance.
+
+2. Project Objectives
+- Analyze total support tickets.
+- Measure ticket resolution hours.
+- Identify SLA breaches.
+- Compare ticket priorities and categories.
+- Monitor SLA compliance.
+
+3. Tools Used
+- Microsoft Excel
+- Microsoft Power BI
+
+4. Methodology
+- Created a practice ticket dataset.
+- Reviewed and validated the data.
+- Imported the dataset into Power BI.
+- Created calculated SLA status.
+- Designed dashboard visuals and KPI cards.
+- Analyzed SLA performance.
+
+5. Key Findings
+- Total Tickets: 30
+- SLA Met: 24
+- SLA Breached: 6
+- SLA Compliance: 80%
+- SLA Breach Rate: 20%
+
+6. Limitations
+The project uses simulated practice data. The results do not represent actual company operations.
+
+7. Conclusion
+The dashboard helps understand ticket performance and SLA compliance. It can help operations teams identify delays and improve service quality.

@@ -1,0 +1,34 @@
+OPERATIONS SLA ANALYTICS
+USER GUIDE
+
+1. Introduction
+This dashboard helps users understand support ticket performance and SLA compliance.
+
+2. Opening the Dashboard
+- Open Microsoft Power BI Desktop.
+- Open Operations_SLA_Analytics.pbix.
+- Select Page 1 to view the main dashboard.
+- Select Page 2 to view SLA Performance Summary.
+
+3. Dashboard Features
+- Total Tickets: Displays the total number of tickets.
+- Total Resolution Hours: Displays total resolution hours.
+- Total SLA Hours: Displays total SLA hours.
+- Priority Analysis: Shows tickets by priority.
+- Category Analysis: Shows tickets by category.
+- Status Analysis: Shows ticket status.
+- Channel Analysis: Shows ticket channels.
+- SLA Breach Analysis: Shows Met and Breached tickets.
+
+4. KPI Results
+- Total Tickets: 30
+- SLA Met: 24
+- SLA Breached: 6
+- SLA Compliance: 80%
+- SLA Breach Rate: 20%
+
+5. Filters
+Users can select available chart categories to explore the dashboard data.
+
+6. Note
+This project uses simulated practice data for learning and analysis.

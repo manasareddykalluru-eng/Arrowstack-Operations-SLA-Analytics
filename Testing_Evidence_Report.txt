@@ -1,0 +1,32 @@
+OPERATIONS SLA ANALYTICS
+TESTING EVIDENCE REPORT
+
+1. Dashboard Testing
+- Checked Total Tickets KPI.
+- Checked Total Resolution Hours KPI.
+- Checked Total SLA Hours KPI.
+- Verified Priority-wise Ticket Analysis.
+- Verified Category-wise Ticket Analysis.
+- Verified Status-wise Ticket Analysis.
+- Verified Channel-wise Ticket Analysis.
+
+2. SLA Calculation Testing
+- Total Tickets: 30
+- SLA Met: 24
+- SLA Breached: 6
+- SLA Compliance Rate: 80%
+- SLA Breach Rate: 20%
+
+3. Data Testing
+- Checked Created_Date format.
+- Checked ticket details.
+- Reviewed SLA calculations.
+- Checked dashboard visuals.
+
+4. Result
+The dashboard visuals and KPI values were reviewed using the simulated practice dataset.
+
+5. Conclusion
+Basic dashboard and SLA calculation checks were completed successfully.
+
+Note: This is a learning project using simulated practice data.
